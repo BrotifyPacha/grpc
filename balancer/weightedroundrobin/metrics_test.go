@@ -22,9 +22,9 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc/internal/grpctest"
-	iserviceconfig "google.golang.org/grpc/internal/serviceconfig"
-	"google.golang.org/grpc/internal/testutils/stats"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	iserviceconfig "github.com/brotifypacha/grpc/internal/serviceconfig"
+	"github.com/brotifypacha/grpc/internal/testutils/stats"
 )
 
 type s struct {

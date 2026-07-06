@@ -26,15 +26,15 @@ import (
 	"strings"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/insecure"
-	_ "google.golang.org/grpc/examples/features/customloadbalancer/client/customroundrobin" // To register custom_round_robin.
-	pb "google.golang.org/grpc/examples/features/proto/echo"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/peer"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/resolver/manual"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	_ "github.com/brotifypacha/grpc/examples/features/customloadbalancer/client/customroundrobin" // To register custom_round_robin.
+	pb "github.com/brotifypacha/grpc/examples/features/proto/echo"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/peer"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/resolver/manual"
+	"github.com/brotifypacha/grpc/serviceconfig"
 )
 
 var (

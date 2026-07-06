@@ -26,16 +26,16 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/admin"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/admin"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc/status"
 
 	v3statusgrpc "github.com/envoyproxy/go-control-plane/envoy/service/status/v3"
 	v3statuspb "github.com/envoyproxy/go-control-plane/envoy/service/status/v3"
-	channelzgrpc "google.golang.org/grpc/channelz/grpc_channelz_v1"
-	channelzpb "google.golang.org/grpc/channelz/grpc_channelz_v1"
+	channelzgrpc "github.com/brotifypacha/grpc/channelz/grpc_channelz_v1"
+	channelzpb "github.com/brotifypacha/grpc/channelz/grpc_channelz_v1"
 )
 
 const (

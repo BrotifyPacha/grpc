@@ -23,8 +23,8 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/internal/envconfig"
-	"google.golang.org/grpc/internal/testutils"
+	"github.com/brotifypacha/grpc/internal/envconfig"
+	"github.com/brotifypacha/grpc/internal/testutils"
 )
 
 func (s) TestParseConfig(t *testing.T) {

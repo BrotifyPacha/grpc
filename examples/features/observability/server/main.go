@@ -31,9 +31,9 @@ import (
 	"syscall"
 	"time"
 
-	"google.golang.org/grpc"
-	pb "google.golang.org/grpc/examples/helloworld/helloworld"
-	"google.golang.org/grpc/gcp/observability"
+	"github.com/brotifypacha/grpc"
+	pb "github.com/brotifypacha/grpc/examples/helloworld/helloworld"
+	"github.com/brotifypacha/grpc/gcp/observability"
 )
 
 var (

@@ -22,9 +22,9 @@
 package nop
 
 import (
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/balancer/base"
-	"google.golang.org/grpc/connectivity"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/balancer/base"
+	"github.com/brotifypacha/grpc/connectivity"
 )
 
 // bal is a balancer with all of its balancer operations as no-ops, other than

@@ -20,9 +20,9 @@ package xdsresource
 import (
 	"fmt"
 
-	"google.golang.org/grpc/internal/pretty"
-	"google.golang.org/grpc/internal/xds/bootstrap"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource/version"
+	"github.com/brotifypacha/grpc/internal/pretty"
+	"github.com/brotifypacha/grpc/internal/xds/bootstrap"
+	"github.com/brotifypacha/grpc/xds/internal/xdsclient/xdsresource/version"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/anypb"
 )

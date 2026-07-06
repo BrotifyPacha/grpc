@@ -27,10 +27,10 @@ import (
 	"net"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/channelz/service"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/channelz/service"
 
-	pb "google.golang.org/grpc/examples/helloworld/helloworld"
+	pb "github.com/brotifypacha/grpc/examples/helloworld/helloworld"
 )
 
 var (

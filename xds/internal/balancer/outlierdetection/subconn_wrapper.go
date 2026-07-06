@@ -22,10 +22,10 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/internal/buffer"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/internal/buffer"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 // subConnWrapper wraps every created SubConn in the Outlier Detection Balancer,

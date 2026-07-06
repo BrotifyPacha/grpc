@@ -22,9 +22,9 @@ import (
 	"testing"
 
 	spb "google.golang.org/genproto/googleapis/rpc/status"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/status"
 	"google.golang.org/protobuf/types/known/anypb"
 )
 

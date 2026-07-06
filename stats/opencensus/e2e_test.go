@@ -32,15 +32,15 @@ import (
 	"go.opencensus.io/tag"
 	"go.opencensus.io/trace"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/encoding/gzip"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/leakcheck"
-	"google.golang.org/grpc/internal/stubserver"
-	"google.golang.org/grpc/internal/testutils"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/encoding/gzip"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/internal/leakcheck"
+	"github.com/brotifypacha/grpc/internal/stubserver"
+	"github.com/brotifypacha/grpc/internal/testutils"
 
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
-	testpb "google.golang.org/grpc/interop/grpc_testing"
+	testgrpc "github.com/brotifypacha/grpc/interop/grpc_testing"
+	testpb "github.com/brotifypacha/grpc/interop/grpc_testing"
 )
 
 type s struct {

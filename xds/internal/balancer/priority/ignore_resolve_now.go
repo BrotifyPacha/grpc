@@ -21,8 +21,8 @@ package priority
 import (
 	"sync/atomic"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 // ignoreResolveNowClientConn wraps a balancer.ClientConn and overrides the

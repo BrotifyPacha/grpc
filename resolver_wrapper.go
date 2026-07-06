@@ -23,12 +23,12 @@ import (
 	"strings"
 	"sync"
 
-	"google.golang.org/grpc/internal/channelz"
-	"google.golang.org/grpc/internal/grpcsync"
-	"google.golang.org/grpc/internal/pretty"
-	"google.golang.org/grpc/internal/resolver/delegatingresolver"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/internal/channelz"
+	"github.com/brotifypacha/grpc/internal/grpcsync"
+	"github.com/brotifypacha/grpc/internal/pretty"
+	"github.com/brotifypacha/grpc/internal/resolver/delegatingresolver"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/serviceconfig"
 )
 
 // ccResolverWrapper is a wrapper on top of cc for resolvers.

@@ -24,8 +24,8 @@ import (
 	"strconv"
 
 	xxhash "github.com/cespare/xxhash/v2"
-	"google.golang.org/grpc/internal/grpclog"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/internal/grpclog"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 type ring struct {

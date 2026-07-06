@@ -36,23 +36,23 @@ import (
 	"time"
 
 	"golang.org/x/oauth2"
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/credentials/alts"
-	"google.golang.org/grpc/credentials/google"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/credentials/oauth"
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/interop"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/testdata"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/credentials"
+	"github.com/brotifypacha/grpc/credentials/alts"
+	"github.com/brotifypacha/grpc/credentials/google"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc/credentials/oauth"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/interop"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/testdata"
 
-	_ "google.golang.org/grpc/balancer/grpclb"      // Register the grpclb load balancing policy.
-	_ "google.golang.org/grpc/balancer/rls"         // Register the RLS load balancing policy.
-	_ "google.golang.org/grpc/xds/googledirectpath" // Register xDS resolver required for c2p directpath.
+	_ "github.com/brotifypacha/grpc/balancer/grpclb"      // Register the grpclb load balancing policy.
+	_ "github.com/brotifypacha/grpc/balancer/rls"         // Register the RLS load balancing policy.
+	_ "github.com/brotifypacha/grpc/xds/googledirectpath" // Register xDS resolver required for c2p directpath.
 
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
+	testgrpc "github.com/brotifypacha/grpc/interop/grpc_testing"
 )
 
 const (
@@ -124,7 +124,7 @@ const (
 )
 
 // Parses the --additional_metadata flag and returns metadata to send on each RPC,
-// formatted as per https://pkg.go.dev/google.golang.org/grpc/metadata#Pairs.
+// formatted as per https://pkg.go.dev/github.com/brotifypacha/grpc/metadata#Pairs.
 // Allow any character but semicolons in values. If the flag is empty, return a nil map.
 func parseAdditionalMetadataFlag() []string {
 	if len(*additionalMetadata) == 0 {

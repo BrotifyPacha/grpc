@@ -23,9 +23,9 @@ import (
 	"fmt"
 	"strings"
 
-	"google.golang.org/grpc/internal/envconfig"
-	"google.golang.org/grpc/internal/metadata"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/internal/envconfig"
+	"github.com/brotifypacha/grpc/internal/metadata"
+	"github.com/brotifypacha/grpc/serviceconfig"
 )
 
 // LBConfig is the balancer config for ring_hash balancer.

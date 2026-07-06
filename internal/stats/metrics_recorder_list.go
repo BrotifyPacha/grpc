@@ -19,8 +19,8 @@ package stats
 import (
 	"fmt"
 
-	estats "google.golang.org/grpc/experimental/stats"
-	"google.golang.org/grpc/stats"
+	estats "github.com/brotifypacha/grpc/experimental/stats"
+	"github.com/brotifypacha/grpc/stats"
 )
 
 // MetricsRecorderList forwards Record calls to all of its metricsRecorders.

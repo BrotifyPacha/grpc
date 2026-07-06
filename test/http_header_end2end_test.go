@@ -23,13 +23,13 @@ import (
 	"net"
 	"testing"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/internal/transport"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc/internal/transport"
+	"github.com/brotifypacha/grpc/status"
 
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
+	testgrpc "github.com/brotifypacha/grpc/interop/grpc_testing"
 )
 
 func (s) TestHTTPHeaderFrameErrorHandlingHTTPMode(t *testing.T) {

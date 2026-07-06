@@ -29,16 +29,16 @@ import (
 	"sync"
 	"time"
 
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/encoding"
-	"google.golang.org/grpc/encoding/proto"
-	"google.golang.org/grpc/internal/transport"
-	"google.golang.org/grpc/mem"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/peer"
-	"google.golang.org/grpc/stats"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/credentials"
+	"github.com/brotifypacha/grpc/encoding"
+	"github.com/brotifypacha/grpc/encoding/proto"
+	"github.com/brotifypacha/grpc/internal/transport"
+	"github.com/brotifypacha/grpc/mem"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/peer"
+	"github.com/brotifypacha/grpc/stats"
+	"github.com/brotifypacha/grpc/status"
 )
 
 // Compressor defines the interface gRPC uses to compress a message.

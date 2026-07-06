@@ -28,11 +28,11 @@ import (
 	"strings"
 	"unsafe"
 
-	"google.golang.org/grpc/attributes"
-	"google.golang.org/grpc/credentials/tls/certprovider"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/internal/xds/matcher"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/attributes"
+	"github.com/brotifypacha/grpc/credentials/tls/certprovider"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/internal/xds/matcher"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 func init() {

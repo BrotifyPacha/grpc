@@ -25,12 +25,12 @@ import (
 	"log"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/credentials/insecure"
 
-	echogrpc "google.golang.org/grpc/examples/features/proto/echo"
-	echopb "google.golang.org/grpc/examples/features/proto/echo"
-	"google.golang.org/grpc/examples/features/stats_monitoring/statshandler"
+	echogrpc "github.com/brotifypacha/grpc/examples/features/proto/echo"
+	echopb "github.com/brotifypacha/grpc/examples/features/proto/echo"
+	"github.com/brotifypacha/grpc/examples/features/stats_monitoring/statshandler"
 )
 
 var addr = flag.String("addr", "localhost:50051", "the address to connect to")

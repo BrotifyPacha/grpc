@@ -17,10 +17,10 @@
 package opentelemetry_test
 
 import (
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/stats"
-	"google.golang.org/grpc/stats/opentelemetry"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc/stats"
+	"github.com/brotifypacha/grpc/stats/opentelemetry"
 
 	"go.opentelemetry.io/otel/sdk/metric"
 )

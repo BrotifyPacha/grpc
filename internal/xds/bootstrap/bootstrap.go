@@ -30,11 +30,11 @@ import (
 	"slices"
 	"strings"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/tls/certprovider"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/internal/envconfig"
-	"google.golang.org/grpc/xds/bootstrap"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/credentials/tls/certprovider"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/internal/envconfig"
+	"github.com/brotifypacha/grpc/xds/bootstrap"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/structpb"
 

@@ -21,10 +21,10 @@ package bootstrap
 import (
 	"encoding/json"
 
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/credentials/google"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/internal/xds/bootstrap/tlscreds"
+	"github.com/brotifypacha/grpc/credentials"
+	"github.com/brotifypacha/grpc/credentials/google"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc/internal/xds/bootstrap/tlscreds"
 )
 
 func init() {

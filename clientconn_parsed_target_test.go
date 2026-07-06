@@ -27,10 +27,10 @@ import (
 	"time"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/internal/testutils"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 func generateTarget(target string) resolver.Target {

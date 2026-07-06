@@ -29,7 +29,7 @@ import (
 	"context"
 	"fmt"
 
-	"google.golang.org/grpc/grpclog"
+	"github.com/brotifypacha/grpc/grpclog"
 )
 
 var logger = grpclog.Component("observability")

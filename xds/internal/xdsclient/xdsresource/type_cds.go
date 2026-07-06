@@ -20,8 +20,8 @@ package xdsresource
 import (
 	"encoding/json"
 
-	"google.golang.org/grpc/internal/xds/bootstrap"
-	"google.golang.org/grpc/internal/xds/matcher"
+	"github.com/brotifypacha/grpc/internal/xds/bootstrap"
+	"github.com/brotifypacha/grpc/internal/xds/matcher"
 	"google.golang.org/protobuf/types/known/anypb"
 )
 

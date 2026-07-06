@@ -22,8 +22,8 @@ package unix
 import (
 	"fmt"
 
-	"google.golang.org/grpc/internal/transport/networktype"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/internal/transport/networktype"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 const unixScheme = "unix"

@@ -24,8 +24,8 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 type mockSubConn struct {

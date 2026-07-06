@@ -23,15 +23,15 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/encoding/gzip"
-	"google.golang.org/grpc/internal/stubserver"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/encoding/gzip"
+	"github.com/brotifypacha/grpc/internal/stubserver"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/status"
 
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
-	testpb "google.golang.org/grpc/interop/grpc_testing"
+	testgrpc "github.com/brotifypacha/grpc/interop/grpc_testing"
+	testpb "github.com/brotifypacha/grpc/interop/grpc_testing"
 )
 
 func (s) TestContextCanceled(t *testing.T) {

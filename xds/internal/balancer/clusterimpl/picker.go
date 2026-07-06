@@ -22,13 +22,13 @@ import (
 	"context"
 
 	v3orcapb "github.com/cncf/xds/go/xds/data/orca/v3"
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/internal/stats"
-	"google.golang.org/grpc/internal/wrr"
-	"google.golang.org/grpc/status"
-	"google.golang.org/grpc/xds/internal/xdsclient"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/internal/stats"
+	"github.com/brotifypacha/grpc/internal/wrr"
+	"github.com/brotifypacha/grpc/status"
+	"github.com/brotifypacha/grpc/xds/internal/xdsclient"
 )
 
 // NewRandomWRR is used when calculating drops. It's exported so that tests can

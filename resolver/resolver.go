@@ -28,11 +28,11 @@ import (
 	"net/url"
 	"strings"
 
-	"google.golang.org/grpc/attributes"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/experimental/stats"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/attributes"
+	"github.com/brotifypacha/grpc/credentials"
+	"github.com/brotifypacha/grpc/experimental/stats"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/serviceconfig"
 )
 
 var (

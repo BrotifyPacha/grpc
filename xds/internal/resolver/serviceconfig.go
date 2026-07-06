@@ -29,17 +29,17 @@ import (
 	"time"
 
 	xxhash "github.com/cespare/xxhash/v2"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/internal/grpcutil"
-	iresolver "google.golang.org/grpc/internal/resolver"
-	"google.golang.org/grpc/internal/serviceconfig"
-	"google.golang.org/grpc/internal/wrr"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/status"
-	"google.golang.org/grpc/xds/internal/balancer/clustermanager"
-	"google.golang.org/grpc/xds/internal/balancer/ringhash"
-	"google.golang.org/grpc/xds/internal/httpfilter"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/internal/grpcutil"
+	iresolver "github.com/brotifypacha/grpc/internal/resolver"
+	"github.com/brotifypacha/grpc/internal/serviceconfig"
+	"github.com/brotifypacha/grpc/internal/wrr"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/status"
+	"github.com/brotifypacha/grpc/xds/internal/balancer/clustermanager"
+	"github.com/brotifypacha/grpc/xds/internal/balancer/ringhash"
+	"github.com/brotifypacha/grpc/xds/internal/httpfilter"
+	"github.com/brotifypacha/grpc/xds/internal/xdsclient/xdsresource"
 )
 
 const (

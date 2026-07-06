@@ -23,10 +23,10 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/internal/grpcutil"
-	iresolver "google.golang.org/grpc/internal/resolver"
-	"google.golang.org/grpc/internal/xds/matcher"
-	"google.golang.org/grpc/metadata"
+	"github.com/brotifypacha/grpc/internal/grpcutil"
+	iresolver "github.com/brotifypacha/grpc/internal/resolver"
+	"github.com/brotifypacha/grpc/internal/xds/matcher"
+	"github.com/brotifypacha/grpc/metadata"
 	"google.golang.org/protobuf/proto"
 )
 

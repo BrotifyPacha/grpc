@@ -24,7 +24,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"google.golang.org/grpc/grpclog"
+	"github.com/brotifypacha/grpc/grpclog"
 )
 
 const (

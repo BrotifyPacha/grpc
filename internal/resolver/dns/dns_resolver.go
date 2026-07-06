@@ -33,13 +33,13 @@ import (
 	"sync"
 	"time"
 
-	grpclbstate "google.golang.org/grpc/balancer/grpclb/state"
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/internal/backoff"
-	"google.golang.org/grpc/internal/envconfig"
-	"google.golang.org/grpc/internal/resolver/dns/internal"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/serviceconfig"
+	grpclbstate "github.com/brotifypacha/grpc/balancer/grpclb/state"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/internal/backoff"
+	"github.com/brotifypacha/grpc/internal/envconfig"
+	"github.com/brotifypacha/grpc/internal/resolver/dns/internal"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/serviceconfig"
 )
 
 var (

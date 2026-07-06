@@ -25,14 +25,14 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/internal/channelz"
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
-	testpb "google.golang.org/grpc/interop/grpc_testing"
-	"google.golang.org/grpc/resolver/manual"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc/internal/channelz"
+	testgrpc "github.com/brotifypacha/grpc/interop/grpc_testing"
+	testpb "github.com/brotifypacha/grpc/interop/grpc_testing"
+	"github.com/brotifypacha/grpc/resolver/manual"
+	"github.com/brotifypacha/grpc/status"
 )
 
 // TestClientConnClose_WithPendingRPC tests the scenario where the channel has

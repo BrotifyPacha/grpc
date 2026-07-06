@@ -24,8 +24,8 @@ import (
 	"fmt"
 	"os"
 
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/internal/grpcutil"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/internal/grpcutil"
 )
 
 var grpclogLogger = grpclog.Component("binarylog")

@@ -27,15 +27,15 @@ import (
 	"net"
 	"strings"
 
-	"google.golang.org/grpc/channelz"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/credentials"
-	estats "google.golang.org/grpc/experimental/stats"
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/channelz"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/credentials"
+	estats "github.com/brotifypacha/grpc/experimental/stats"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/serviceconfig"
 )
 
 var (

@@ -24,8 +24,8 @@ import (
 	"strconv"
 	"strings"
 
-	"google.golang.org/grpc/internal/grpcutil"
-	"google.golang.org/grpc/metadata"
+	"github.com/brotifypacha/grpc/internal/grpcutil"
+	"github.com/brotifypacha/grpc/metadata"
 )
 
 // HeaderMatcher is an interface for header matchers. These are

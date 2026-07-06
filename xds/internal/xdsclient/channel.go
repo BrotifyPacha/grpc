@@ -23,16 +23,16 @@ import (
 	"strings"
 	"time"
 
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/internal/backoff"
-	igrpclog "google.golang.org/grpc/internal/grpclog"
-	"google.golang.org/grpc/internal/grpcsync"
-	"google.golang.org/grpc/internal/xds/bootstrap"
-	"google.golang.org/grpc/xds/internal/xdsclient/load"
-	"google.golang.org/grpc/xds/internal/xdsclient/transport"
-	"google.golang.org/grpc/xds/internal/xdsclient/transport/ads"
-	"google.golang.org/grpc/xds/internal/xdsclient/transport/lrs"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/internal/backoff"
+	igrpclog "github.com/brotifypacha/grpc/internal/grpclog"
+	"github.com/brotifypacha/grpc/internal/grpcsync"
+	"github.com/brotifypacha/grpc/internal/xds/bootstrap"
+	"github.com/brotifypacha/grpc/xds/internal/xdsclient/load"
+	"github.com/brotifypacha/grpc/xds/internal/xdsclient/transport"
+	"github.com/brotifypacha/grpc/xds/internal/xdsclient/transport/ads"
+	"github.com/brotifypacha/grpc/xds/internal/xdsclient/transport/lrs"
+	"github.com/brotifypacha/grpc/xds/internal/xdsclient/xdsresource"
 )
 
 // xdsChannelEventHandler wraps callbacks used to notify the xDS client about

@@ -18,7 +18,7 @@
 
 package balancer
 
-import "google.golang.org/grpc/connectivity"
+import "github.com/brotifypacha/grpc/connectivity"
 
 // ConnectivityStateEvaluator takes the connectivity states of multiple SubConns
 // and returns one aggregated connectivity state.

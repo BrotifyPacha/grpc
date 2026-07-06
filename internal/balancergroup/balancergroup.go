@@ -24,13 +24,13 @@ import (
 	"sync"
 	"time"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/internal/balancer/gracefulswitch"
-	"google.golang.org/grpc/internal/cache"
-	"google.golang.org/grpc/internal/grpclog"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/internal/balancer/gracefulswitch"
+	"github.com/brotifypacha/grpc/internal/cache"
+	"github.com/brotifypacha/grpc/internal/grpclog"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/serviceconfig"
 )
 
 // subBalancerWrapper is used to keep the configurations that will be used to start

@@ -21,9 +21,9 @@ package grpclb
 import (
 	"encoding/json"
 
-	"google.golang.org/grpc/balancer/pickfirst"
-	"google.golang.org/grpc/balancer/roundrobin"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/balancer/pickfirst"
+	"github.com/brotifypacha/grpc/balancer/roundrobin"
+	"github.com/brotifypacha/grpc/serviceconfig"
 )
 
 const (

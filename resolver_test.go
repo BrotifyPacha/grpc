@@ -25,12 +25,12 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/attributes"
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/internal/balancer/stub"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/resolver/manual"
+	"github.com/brotifypacha/grpc/attributes"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc/internal/balancer/stub"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/resolver/manual"
 )
 
 type wrapResolverBuilder struct {

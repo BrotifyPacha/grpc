@@ -18,7 +18,7 @@
 
 package grpclog
 
-import "google.golang.org/grpc/grpclog/internal"
+import "github.com/brotifypacha/grpc/grpclog/internal"
 
 // Logger mimics golang's standard Logger as an interface.
 //

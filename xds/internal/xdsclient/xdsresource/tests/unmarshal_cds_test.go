@@ -25,19 +25,19 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 	"github.com/google/go-cmp/cmp/cmpopts"
-	"google.golang.org/grpc/balancer/leastrequest"
-	"google.golang.org/grpc/internal/balancer/stub"
-	"google.golang.org/grpc/internal/envconfig"
-	"google.golang.org/grpc/internal/grpctest"
-	iserviceconfig "google.golang.org/grpc/internal/serviceconfig"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/internal/testutils/xds/e2e"
-	"google.golang.org/grpc/internal/xds/bootstrap"
-	"google.golang.org/grpc/serviceconfig"
-	"google.golang.org/grpc/xds/internal"
-	"google.golang.org/grpc/xds/internal/balancer/ringhash"
-	"google.golang.org/grpc/xds/internal/balancer/wrrlocality"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource"
+	"github.com/brotifypacha/grpc/balancer/leastrequest"
+	"github.com/brotifypacha/grpc/internal/balancer/stub"
+	"github.com/brotifypacha/grpc/internal/envconfig"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	iserviceconfig "github.com/brotifypacha/grpc/internal/serviceconfig"
+	"github.com/brotifypacha/grpc/internal/testutils"
+	"github.com/brotifypacha/grpc/internal/testutils/xds/e2e"
+	"github.com/brotifypacha/grpc/internal/xds/bootstrap"
+	"github.com/brotifypacha/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/xds/internal"
+	"github.com/brotifypacha/grpc/xds/internal/balancer/ringhash"
+	"github.com/brotifypacha/grpc/xds/internal/balancer/wrrlocality"
+	"github.com/brotifypacha/grpc/xds/internal/xdsclient/xdsresource"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/anypb"
 	"google.golang.org/protobuf/types/known/structpb"
@@ -52,8 +52,8 @@ import (
 	v3roundrobinpb "github.com/envoyproxy/go-control-plane/envoy/extensions/load_balancing_policies/round_robin/v3"
 	v3wrrlocalitypb "github.com/envoyproxy/go-control-plane/envoy/extensions/load_balancing_policies/wrr_locality/v3"
 
-	_ "google.golang.org/grpc/balancer/roundrobin" // To register round_robin load balancer.
-	_ "google.golang.org/grpc/xds"                 // Register the xDS LB Registry Converters.
+	_ "github.com/brotifypacha/grpc/balancer/roundrobin" // To register round_robin load balancer.
+	_ "github.com/brotifypacha/grpc/xds"                 // Register the xDS LB Registry Converters.
 )
 
 type s struct {

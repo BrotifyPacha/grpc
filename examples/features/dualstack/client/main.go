@@ -27,11 +27,11 @@ import (
 	"strings"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/insecure"
-	hwpb "google.golang.org/grpc/examples/helloworld/helloworld"
-	"google.golang.org/grpc/peer"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	hwpb "github.com/brotifypacha/grpc/examples/helloworld/helloworld"
+	"github.com/brotifypacha/grpc/peer"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 const (

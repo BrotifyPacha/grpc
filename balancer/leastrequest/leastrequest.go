@@ -26,14 +26,14 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/balancer/endpointsharding"
-	"google.golang.org/grpc/balancer/pickfirst/pickfirstleaf"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/grpclog"
-	internalgrpclog "google.golang.org/grpc/internal/grpclog"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/balancer/endpointsharding"
+	"github.com/brotifypacha/grpc/balancer/pickfirst/pickfirstleaf"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/grpclog"
+	internalgrpclog "github.com/brotifypacha/grpc/internal/grpclog"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/serviceconfig"
 )
 
 // Name is the name of the least request balancer.

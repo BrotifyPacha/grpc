@@ -40,8 +40,8 @@ import (
 	"sync"
 	"time"
 
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/grpclog"
+	"github.com/brotifypacha/grpc/credentials"
+	"github.com/brotifypacha/grpc/grpclog"
 )
 
 const (

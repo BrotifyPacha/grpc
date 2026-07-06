@@ -29,13 +29,13 @@ import (
 	"path/filepath"
 	"time"
 
-	pb "google.golang.org/grpc/examples/features/proto/echo"
+	pb "github.com/brotifypacha/grpc/examples/features/proto/echo"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/credentials/tls/certprovider"
-	"google.golang.org/grpc/credentials/tls/certprovider/pemfile"
-	"google.golang.org/grpc/security/advancedtls"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc/credentials/tls/certprovider"
+	"github.com/brotifypacha/grpc/credentials/tls/certprovider/pemfile"
+	"github.com/brotifypacha/grpc/security/advancedtls"
 )
 
 type server struct {

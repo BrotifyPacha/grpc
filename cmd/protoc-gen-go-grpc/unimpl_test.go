@@ -21,8 +21,8 @@ package main_test
 import (
 	"testing"
 
-	"google.golang.org/grpc"
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
+	"github.com/brotifypacha/grpc"
+	testgrpc "github.com/brotifypacha/grpc/interop/grpc_testing"
 )
 
 type unimplEmbeddedByPointer struct {

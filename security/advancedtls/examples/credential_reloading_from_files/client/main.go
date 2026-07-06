@@ -26,11 +26,11 @@ import (
 	"log"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/tls/certprovider/pemfile"
-	pb "google.golang.org/grpc/examples/helloworld/helloworld"
-	"google.golang.org/grpc/security/advancedtls"
-	"google.golang.org/grpc/security/advancedtls/testdata"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/credentials/tls/certprovider/pemfile"
+	pb "github.com/brotifypacha/grpc/examples/helloworld/helloworld"
+	"github.com/brotifypacha/grpc/security/advancedtls"
+	"github.com/brotifypacha/grpc/security/advancedtls/testdata"
 )
 
 var address = "localhost:50051"

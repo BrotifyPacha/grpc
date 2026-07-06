@@ -27,14 +27,14 @@ import (
 	"log"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/orca"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc/orca"
 
 	v3orcapb "github.com/cncf/xds/go/xds/data/orca/v3"
-	pb "google.golang.org/grpc/examples/features/proto/echo"
+	pb "github.com/brotifypacha/grpc/examples/features/proto/echo"
 )
 
 var addr = flag.String("addr", "localhost:50051", "the address to connect to")

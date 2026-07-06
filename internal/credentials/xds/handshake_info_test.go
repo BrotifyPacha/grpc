@@ -26,8 +26,8 @@ import (
 	"regexp"
 	"testing"
 
-	"google.golang.org/grpc/credentials/tls/certprovider"
-	"google.golang.org/grpc/internal/xds/matcher"
+	"github.com/brotifypacha/grpc/credentials/tls/certprovider"
+	"github.com/brotifypacha/grpc/internal/xds/matcher"
 )
 
 type testCertProvider struct {

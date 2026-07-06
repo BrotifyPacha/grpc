@@ -28,8 +28,8 @@ import (
 	"reflect"
 	"testing"
 
-	core "google.golang.org/grpc/credentials/alts/internal"
-	"google.golang.org/grpc/internal/grpctest"
+	core "github.com/brotifypacha/grpc/credentials/alts/internal"
+	"github.com/brotifypacha/grpc/internal/grpctest"
 )
 
 type s struct {

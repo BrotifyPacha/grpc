@@ -25,9 +25,9 @@ import (
 	"net/url"
 	"os"
 
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/stats/opentelemetry/internal"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/stats/opentelemetry/internal"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/structpb"
 

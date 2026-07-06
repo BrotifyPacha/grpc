@@ -21,7 +21,7 @@ package grpctest
 import (
 	"testing"
 
-	"google.golang.org/grpc/grpclog"
+	"github.com/brotifypacha/grpc/grpclog"
 )
 
 type s struct {

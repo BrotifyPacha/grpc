@@ -21,12 +21,12 @@ package protoconv
 import (
 	"time"
 
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/internal/channelz"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/internal/channelz"
+	"github.com/brotifypacha/grpc/status"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	channelzpb "google.golang.org/grpc/channelz/grpc_channelz_v1"
+	channelzpb "github.com/brotifypacha/grpc/channelz/grpc_channelz_v1"
 )
 
 func subChannelToProto(cm *channelz.SubChannel) *channelzpb.Subchannel {

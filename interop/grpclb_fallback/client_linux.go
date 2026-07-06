@@ -30,15 +30,15 @@ import (
 	"time"
 
 	"golang.org/x/sys/unix"
-	"google.golang.org/grpc"
-	_ "google.golang.org/grpc/balancer/grpclb"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/credentials/alts"
-	"google.golang.org/grpc/credentials/google"
-	_ "google.golang.org/grpc/xds/googledirectpath"
+	"github.com/brotifypacha/grpc"
+	_ "github.com/brotifypacha/grpc/balancer/grpclb"
+	"github.com/brotifypacha/grpc/credentials"
+	"github.com/brotifypacha/grpc/credentials/alts"
+	"github.com/brotifypacha/grpc/credentials/google"
+	_ "github.com/brotifypacha/grpc/xds/googledirectpath"
 
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
-	testpb "google.golang.org/grpc/interop/grpc_testing"
+	testgrpc "github.com/brotifypacha/grpc/interop/grpc_testing"
+	testpb "github.com/brotifypacha/grpc/interop/grpc_testing"
 )
 
 var (

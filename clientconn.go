@@ -30,27 +30,27 @@ import (
 	"sync/atomic"
 	"time"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/balancer/base"
-	"google.golang.org/grpc/balancer/pickfirst"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/internal/channelz"
-	"google.golang.org/grpc/internal/grpcsync"
-	"google.golang.org/grpc/internal/idle"
-	iresolver "google.golang.org/grpc/internal/resolver"
-	"google.golang.org/grpc/internal/stats"
-	"google.golang.org/grpc/internal/transport"
-	"google.golang.org/grpc/keepalive"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/serviceconfig"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/balancer/base"
+	"github.com/brotifypacha/grpc/balancer/pickfirst"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/internal/channelz"
+	"github.com/brotifypacha/grpc/internal/grpcsync"
+	"github.com/brotifypacha/grpc/internal/idle"
+	iresolver "github.com/brotifypacha/grpc/internal/resolver"
+	"github.com/brotifypacha/grpc/internal/stats"
+	"github.com/brotifypacha/grpc/internal/transport"
+	"github.com/brotifypacha/grpc/keepalive"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/status"
 
-	_ "google.golang.org/grpc/balancer/roundrobin"           // To register roundrobin.
-	_ "google.golang.org/grpc/internal/resolver/passthrough" // To register passthrough resolver.
-	_ "google.golang.org/grpc/internal/resolver/unix"        // To register unix resolver.
-	_ "google.golang.org/grpc/resolver/dns"                  // To register dns resolver.
+	_ "github.com/brotifypacha/grpc/balancer/roundrobin"           // To register roundrobin.
+	_ "github.com/brotifypacha/grpc/internal/resolver/passthrough" // To register passthrough resolver.
+	_ "github.com/brotifypacha/grpc/internal/resolver/unix"        // To register unix resolver.
+	_ "github.com/brotifypacha/grpc/resolver/dns"                  // To register dns resolver.
 )
 
 const (

@@ -25,10 +25,10 @@ import (
 	"time"
 
 	v3orcapb "github.com/cncf/xds/go/xds/data/orca/v3"
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/balancer/base"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/orca"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/balancer/base"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/orca"
 )
 
 func init() {

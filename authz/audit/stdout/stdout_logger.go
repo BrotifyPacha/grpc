@@ -25,8 +25,8 @@ import (
 	"os"
 	"time"
 
-	"google.golang.org/grpc/authz/audit"
-	"google.golang.org/grpc/grpclog"
+	"github.com/brotifypacha/grpc/authz/audit"
+	"github.com/brotifypacha/grpc/grpclog"
 )
 
 var grpcLogger = grpclog.Component("authz-audit")

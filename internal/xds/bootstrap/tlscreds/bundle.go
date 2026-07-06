@@ -29,9 +29,9 @@ import (
 	"net"
 	"sync"
 
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/credentials/tls/certprovider"
-	"google.golang.org/grpc/credentials/tls/certprovider/pemfile"
+	"github.com/brotifypacha/grpc/credentials"
+	"github.com/brotifypacha/grpc/credentials/tls/certprovider"
+	"github.com/brotifypacha/grpc/credentials/tls/certprovider/pemfile"
 )
 
 // bundle is an implementation of credentials.Bundle which implements mTLS

@@ -21,11 +21,11 @@ package priority
 import (
 	"time"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/balancer/base"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/balancer/base"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/serviceconfig"
 )
 
 type childBalancer struct {

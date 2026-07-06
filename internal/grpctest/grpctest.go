@@ -27,7 +27,7 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc/internal/leakcheck"
+	"github.com/brotifypacha/grpc/internal/leakcheck"
 )
 
 var lcFailed uint32

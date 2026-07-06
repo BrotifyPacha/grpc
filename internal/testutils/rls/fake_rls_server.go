@@ -25,12 +25,12 @@ import (
 	"sync"
 	"testing"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/codes"
-	rlsgrpc "google.golang.org/grpc/internal/proto/grpc_lookup_v1"
-	rlspb "google.golang.org/grpc/internal/proto/grpc_lookup_v1"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/codes"
+	rlsgrpc "github.com/brotifypacha/grpc/internal/proto/grpc_lookup_v1"
+	rlspb "github.com/brotifypacha/grpc/internal/proto/grpc_lookup_v1"
+	"github.com/brotifypacha/grpc/internal/testutils"
+	"github.com/brotifypacha/grpc/status"
 )
 
 // RouteLookupResponse wraps an RLS response and the associated error to be sent

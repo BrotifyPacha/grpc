@@ -21,8 +21,8 @@ package admin_test
 import (
 	"testing"
 
-	"google.golang.org/grpc/admin/test"
-	"google.golang.org/grpc/codes"
+	"github.com/brotifypacha/grpc/admin/test"
+	"github.com/brotifypacha/grpc/codes"
 )
 
 func TestRegisterNoCSDS(t *testing.T) {

@@ -24,11 +24,11 @@ import (
 	"strings"
 	"testing"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/internal/stubserver"
-	testpb "google.golang.org/grpc/interop/grpc_testing"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/internal/stubserver"
+	testpb "github.com/brotifypacha/grpc/interop/grpc_testing"
+	"github.com/brotifypacha/grpc/status"
 )
 
 // TestInvoke verifies a straightforward invocation of ClientConn.Invoke().

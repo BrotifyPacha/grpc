@@ -31,14 +31,14 @@ import (
 	otelmetric "go.opentelemetry.io/otel/metric"
 	"go.opentelemetry.io/otel/metric/noop"
 	"go.opentelemetry.io/otel/trace"
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/codes"
-	experimental "google.golang.org/grpc/experimental/opentelemetry"
-	estats "google.golang.org/grpc/experimental/stats"
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/stats"
-	otelinternal "google.golang.org/grpc/stats/opentelemetry/internal"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/codes"
+	experimental "github.com/brotifypacha/grpc/experimental/opentelemetry"
+	estats "github.com/brotifypacha/grpc/experimental/stats"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/stats"
+	otelinternal "github.com/brotifypacha/grpc/stats/opentelemetry/internal"
 )
 
 func init() {

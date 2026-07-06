@@ -26,7 +26,7 @@ import (
 	"testing"
 
 	"github.com/spiffe/go-spiffe/v2/bundle/spiffebundle"
-	"google.golang.org/grpc/testdata"
+	"github.com/brotifypacha/grpc/testdata"
 )
 
 // loadSPIFFEBundleMap loads a SPIFFE Bundle Map from a file. See the SPIFFE

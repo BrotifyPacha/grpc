@@ -22,9 +22,9 @@ import (
 	"sync/atomic"
 
 	"golang.org/x/net/http2"
-	"google.golang.org/grpc/mem"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc/mem"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/status"
 )
 
 // ClientStream implements streaming functionality for a gRPC client.

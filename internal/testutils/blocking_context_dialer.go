@@ -23,7 +23,7 @@ import (
 	"net"
 	"sync"
 
-	"google.golang.org/grpc/grpclog"
+	"github.com/brotifypacha/grpc/grpclog"
 )
 
 var logger = grpclog.Component("testutils")

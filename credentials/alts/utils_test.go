@@ -27,10 +27,10 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc/codes"
-	altspb "google.golang.org/grpc/credentials/alts/internal/proto/grpc_gcp"
-	"google.golang.org/grpc/peer"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc/codes"
+	altspb "github.com/brotifypacha/grpc/credentials/alts/internal/proto/grpc_gcp"
+	"github.com/brotifypacha/grpc/peer"
+	"github.com/brotifypacha/grpc/status"
 )
 
 const (

@@ -19,9 +19,9 @@
 package balancer
 
 import (
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 // A SubConn represents a single connection to a gRPC backend service.

@@ -24,13 +24,13 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/internal/balancer/weight"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/xds/internal"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/internal/balancer/weight"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/internal/testutils"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/xds/internal"
 )
 
 const (

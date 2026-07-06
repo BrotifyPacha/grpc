@@ -23,8 +23,8 @@ package tracing
 import (
 	"context"
 
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/metadata"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/metadata"
 )
 
 var logger = grpclog.Component("otel-plugin")

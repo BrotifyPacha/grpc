@@ -28,11 +28,11 @@ import (
 	"net"
 	"time"
 
-	"google.golang.org/grpc"
-	pb "google.golang.org/grpc/examples/features/proto/echo"
-	"google.golang.org/grpc/health"
-	healthgrpc "google.golang.org/grpc/health/grpc_health_v1"
-	healthpb "google.golang.org/grpc/health/grpc_health_v1"
+	"github.com/brotifypacha/grpc"
+	pb "github.com/brotifypacha/grpc/examples/features/proto/echo"
+	"github.com/brotifypacha/grpc/health"
+	healthgrpc "github.com/brotifypacha/grpc/health/grpc_health_v1"
+	healthpb "github.com/brotifypacha/grpc/health/grpc_health_v1"
 )
 
 var (

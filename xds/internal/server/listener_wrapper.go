@@ -26,14 +26,14 @@ import (
 	"sync"
 	"time"
 
-	"google.golang.org/grpc/backoff"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/grpclog"
-	internalbackoff "google.golang.org/grpc/internal/backoff"
-	internalgrpclog "google.golang.org/grpc/internal/grpclog"
-	"google.golang.org/grpc/internal/grpcsync"
-	"google.golang.org/grpc/internal/xds/bootstrap"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource"
+	"github.com/brotifypacha/grpc/backoff"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/grpclog"
+	internalbackoff "github.com/brotifypacha/grpc/internal/backoff"
+	internalgrpclog "github.com/brotifypacha/grpc/internal/grpclog"
+	"github.com/brotifypacha/grpc/internal/grpcsync"
+	"github.com/brotifypacha/grpc/internal/xds/bootstrap"
+	"github.com/brotifypacha/grpc/xds/internal/xdsclient/xdsresource"
 )
 
 var (

@@ -27,16 +27,16 @@ import (
 	"time"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/proxyattributes"
-	"google.golang.org/grpc/internal/resolver/delegatingresolver"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/internal/transport/networktype"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/resolver/manual"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/internal/proxyattributes"
+	"github.com/brotifypacha/grpc/internal/resolver/delegatingresolver"
+	"github.com/brotifypacha/grpc/internal/testutils"
+	"github.com/brotifypacha/grpc/internal/transport/networktype"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/resolver/manual"
+	"github.com/brotifypacha/grpc/serviceconfig"
 
-	_ "google.golang.org/grpc/resolver/dns" // To register dns resolver.
+	_ "github.com/brotifypacha/grpc/resolver/dns" // To register dns resolver.
 )
 
 type s struct {

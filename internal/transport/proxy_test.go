@@ -29,10 +29,10 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc/internal/proxyattributes"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/internal/testutils/proxyserver"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/internal/proxyattributes"
+	"github.com/brotifypacha/grpc/internal/testutils"
+	"github.com/brotifypacha/grpc/internal/testutils/proxyserver"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 func (s) TestHTTPConnectWithServerHello(t *testing.T) {

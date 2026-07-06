@@ -24,9 +24,9 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/attributes"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/attributes"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 func TestGet(t *testing.T) {

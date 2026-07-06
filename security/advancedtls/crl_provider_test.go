@@ -29,7 +29,7 @@ import (
 	"time"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/security/advancedtls/testdata"
+	"github.com/brotifypacha/grpc/security/advancedtls/testdata"
 )
 
 // TestStaticCRLProvider tests how StaticCRLProvider handles the major four

@@ -24,9 +24,9 @@ import (
 	"strings"
 	"time"
 
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/internal/xds/matcher"
-	"google.golang.org/grpc/xds/internal/clusterspecifier"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/internal/xds/matcher"
+	"github.com/brotifypacha/grpc/xds/internal/clusterspecifier"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/anypb"
 

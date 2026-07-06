@@ -31,16 +31,16 @@ import (
 	"sync/atomic"
 	"time"
 
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/internal/channelz"
-	"google.golang.org/grpc/keepalive"
-	"google.golang.org/grpc/mem"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/peer"
-	"google.golang.org/grpc/stats"
-	"google.golang.org/grpc/status"
-	"google.golang.org/grpc/tap"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/credentials"
+	"github.com/brotifypacha/grpc/internal/channelz"
+	"github.com/brotifypacha/grpc/keepalive"
+	"github.com/brotifypacha/grpc/mem"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/peer"
+	"github.com/brotifypacha/grpc/stats"
+	"github.com/brotifypacha/grpc/status"
+	"github.com/brotifypacha/grpc/tap"
 )
 
 const logLevel = 2

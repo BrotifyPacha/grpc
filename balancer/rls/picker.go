@@ -25,15 +25,15 @@ import (
 	"sync/atomic"
 	"time"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/balancer/rls/internal/keys"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/connectivity"
-	estats "google.golang.org/grpc/experimental/stats"
-	internalgrpclog "google.golang.org/grpc/internal/grpclog"
-	rlspb "google.golang.org/grpc/internal/proto/grpc_lookup_v1"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/balancer/rls/internal/keys"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/connectivity"
+	estats "github.com/brotifypacha/grpc/experimental/stats"
+	internalgrpclog "github.com/brotifypacha/grpc/internal/grpclog"
+	rlspb "github.com/brotifypacha/grpc/internal/proto/grpc_lookup_v1"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/status"
 )
 
 var (

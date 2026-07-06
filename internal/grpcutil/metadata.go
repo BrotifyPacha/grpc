@@ -21,7 +21,7 @@ package grpcutil
 import (
 	"context"
 
-	"google.golang.org/grpc/metadata"
+	"github.com/brotifypacha/grpc/metadata"
 )
 
 type mdExtraKey struct{}

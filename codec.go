@@ -19,9 +19,9 @@
 package grpc
 
 import (
-	"google.golang.org/grpc/encoding"
-	_ "google.golang.org/grpc/encoding/proto" // to register the Codec for "proto"
-	"google.golang.org/grpc/mem"
+	"github.com/brotifypacha/grpc/encoding"
+	_ "github.com/brotifypacha/grpc/encoding/proto" // to register the Codec for "proto"
+	"github.com/brotifypacha/grpc/mem"
 )
 
 // baseCodec captures the new encoding.CodecV2 interface without the Name

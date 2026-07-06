@@ -31,16 +31,16 @@ import (
 	"strings"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/authz"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/examples/data"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/authz"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/credentials"
+	"github.com/brotifypacha/grpc/examples/data"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/status"
 
-	"google.golang.org/grpc/examples/features/authz/token"
-	pb "google.golang.org/grpc/examples/features/proto/echo"
+	"github.com/brotifypacha/grpc/examples/features/authz/token"
+	pb "github.com/brotifypacha/grpc/examples/features/proto/echo"
 )
 
 const (

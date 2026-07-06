@@ -23,8 +23,8 @@ import (
 	"math"
 	"testing"
 
-	"google.golang.org/grpc/internal/balancer/weight"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/internal/balancer/weight"
+	"github.com/brotifypacha/grpc/resolver"
 
 	xxhash "github.com/cespare/xxhash/v2"
 )

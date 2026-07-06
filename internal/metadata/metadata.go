@@ -25,8 +25,8 @@ import (
 	"fmt"
 	"strings"
 
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 type mdKeyType string

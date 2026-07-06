@@ -25,10 +25,10 @@ import (
 	"fmt"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/keepalive"
-	"google.golang.org/grpc/xds/internal/clients"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/credentials"
+	"github.com/brotifypacha/grpc/keepalive"
+	"github.com/brotifypacha/grpc/xds/internal/clients"
 )
 
 // ServerIdentifierExtension holds settings for connecting to a gRPC server,

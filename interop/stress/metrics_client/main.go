@@ -25,10 +25,10 @@ import (
 	"fmt"
 	"io"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/grpclog"
-	metricspb "google.golang.org/grpc/interop/stress/grpc_testing"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc/grpclog"
+	metricspb "github.com/brotifypacha/grpc/interop/stress/grpc_testing"
 )
 
 var (

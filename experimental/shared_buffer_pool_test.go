@@ -25,14 +25,14 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/encoding/gzip"
-	"google.golang.org/grpc/experimental"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/stubserver"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/encoding/gzip"
+	"github.com/brotifypacha/grpc/experimental"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/internal/stubserver"
 
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
-	testpb "google.golang.org/grpc/interop/grpc_testing"
+	testgrpc "github.com/brotifypacha/grpc/interop/grpc_testing"
+	testpb "github.com/brotifypacha/grpc/interop/grpc_testing"
 )
 
 type s struct {

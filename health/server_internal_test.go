@@ -23,8 +23,8 @@ import (
 	"testing"
 	"time"
 
-	healthpb "google.golang.org/grpc/health/grpc_health_v1"
-	"google.golang.org/grpc/internal/grpctest"
+	healthpb "github.com/brotifypacha/grpc/health/grpc_health_v1"
+	"github.com/brotifypacha/grpc/internal/grpctest"
 )
 
 type s struct {

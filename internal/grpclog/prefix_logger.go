@@ -23,7 +23,7 @@ package grpclog
 import (
 	"fmt"
 
-	"google.golang.org/grpc/grpclog"
+	"github.com/brotifypacha/grpc/grpclog"
 )
 
 // PrefixLogger does logging with a prefix.

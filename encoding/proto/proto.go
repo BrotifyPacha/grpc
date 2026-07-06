@@ -23,8 +23,8 @@ package proto
 import (
 	"fmt"
 
-	"google.golang.org/grpc/encoding"
-	"google.golang.org/grpc/mem"
+	"github.com/brotifypacha/grpc/encoding"
+	"github.com/brotifypacha/grpc/mem"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/protoadapt"
 )

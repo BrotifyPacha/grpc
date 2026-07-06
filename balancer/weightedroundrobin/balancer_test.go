@@ -27,21 +27,21 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/stubserver"
-	"google.golang.org/grpc/internal/testutils/roundrobin"
-	"google.golang.org/grpc/internal/testutils/stats"
-	"google.golang.org/grpc/orca"
-	"google.golang.org/grpc/peer"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/internal/stubserver"
+	"github.com/brotifypacha/grpc/internal/testutils/roundrobin"
+	"github.com/brotifypacha/grpc/internal/testutils/stats"
+	"github.com/brotifypacha/grpc/orca"
+	"github.com/brotifypacha/grpc/peer"
+	"github.com/brotifypacha/grpc/resolver"
 
-	wrr "google.golang.org/grpc/balancer/weightedroundrobin"
-	iwrr "google.golang.org/grpc/balancer/weightedroundrobin/internal"
+	wrr "github.com/brotifypacha/grpc/balancer/weightedroundrobin"
+	iwrr "github.com/brotifypacha/grpc/balancer/weightedroundrobin/internal"
 
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
-	testpb "google.golang.org/grpc/interop/grpc_testing"
+	testgrpc "github.com/brotifypacha/grpc/interop/grpc_testing"
+	testpb "github.com/brotifypacha/grpc/interop/grpc_testing"
 )
 
 type s struct {

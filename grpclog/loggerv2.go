@@ -24,7 +24,7 @@ import (
 	"strconv"
 	"strings"
 
-	"google.golang.org/grpc/grpclog/internal"
+	"github.com/brotifypacha/grpc/grpclog/internal"
 )
 
 // LoggerV2 does underlying logging work for grpclog.

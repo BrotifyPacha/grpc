@@ -29,19 +29,19 @@ import (
 	"time"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/authz"
-	"google.golang.org/grpc/authz/audit"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/stubserver"
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
-	testpb "google.golang.org/grpc/interop/grpc_testing"
-	"google.golang.org/grpc/status"
-	"google.golang.org/grpc/testdata"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/authz"
+	"github.com/brotifypacha/grpc/authz/audit"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/credentials"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/internal/stubserver"
+	testgrpc "github.com/brotifypacha/grpc/interop/grpc_testing"
+	testpb "github.com/brotifypacha/grpc/interop/grpc_testing"
+	"github.com/brotifypacha/grpc/status"
+	"github.com/brotifypacha/grpc/testdata"
 
-	_ "google.golang.org/grpc/authz/audit/stdout"
+	_ "github.com/brotifypacha/grpc/authz/audit/stdout"
 )
 
 type s struct {

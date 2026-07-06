@@ -23,16 +23,16 @@ import (
 	"fmt"
 	"sync"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/experimental/stats"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/internal/balancer/gracefulswitch"
-	"google.golang.org/grpc/internal/channelz"
-	"google.golang.org/grpc/internal/grpcsync"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/experimental/stats"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/internal/balancer/gracefulswitch"
+	"github.com/brotifypacha/grpc/internal/channelz"
+	"github.com/brotifypacha/grpc/internal/grpcsync"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/status"
 )
 
 var (

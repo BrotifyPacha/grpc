@@ -22,10 +22,10 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/attributes"
-	"google.golang.org/grpc/internal/balancer/weight"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/attributes"
+	"github.com/brotifypacha/grpc/internal/balancer/weight"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 type s struct {

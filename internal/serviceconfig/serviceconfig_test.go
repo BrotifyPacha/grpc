@@ -24,8 +24,8 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/balancer"
-	externalserviceconfig "google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/balancer"
+	externalserviceconfig "github.com/brotifypacha/grpc/serviceconfig"
 )
 
 type testBalancerConfigType struct {

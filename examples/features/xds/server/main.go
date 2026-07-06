@@ -29,14 +29,14 @@ import (
 	"net"
 	"os"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/insecure"
-	xdscreds "google.golang.org/grpc/credentials/xds"
-	pb "google.golang.org/grpc/examples/helloworld/helloworld"
-	"google.golang.org/grpc/health"
-	healthgrpc "google.golang.org/grpc/health/grpc_health_v1"
-	healthpb "google.golang.org/grpc/health/grpc_health_v1"
-	"google.golang.org/grpc/xds"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	xdscreds "github.com/brotifypacha/grpc/credentials/xds"
+	pb "github.com/brotifypacha/grpc/examples/helloworld/helloworld"
+	"github.com/brotifypacha/grpc/health"
+	healthgrpc "github.com/brotifypacha/grpc/health/grpc_health_v1"
+	healthpb "github.com/brotifypacha/grpc/health/grpc_health_v1"
+	"github.com/brotifypacha/grpc/xds"
 )
 
 var (

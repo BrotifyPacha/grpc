@@ -21,9 +21,9 @@ package stats
 import (
 	"maps"
 
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/stats"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/stats"
 )
 
 func init() {

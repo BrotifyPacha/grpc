@@ -29,9 +29,9 @@ import (
 
 	"go.opencensus.io/stats/view"
 	"go.opencensus.io/trace"
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/stats/opencensus"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/stats/opencensus"
 )
 
 var (

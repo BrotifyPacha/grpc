@@ -24,8 +24,8 @@ import (
 	"errors"
 	"fmt"
 
-	ibackoff "google.golang.org/grpc/internal/backoff"
-	"google.golang.org/grpc/metadata"
+	ibackoff "github.com/brotifypacha/grpc/internal/backoff"
+	"github.com/brotifypacha/grpc/metadata"
 	"google.golang.org/protobuf/proto"
 
 	v3orcapb "github.com/cncf/xds/go/xds/data/orca/v3"

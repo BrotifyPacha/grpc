@@ -29,13 +29,13 @@ import (
 	"sync"
 	"time"
 
-	"google.golang.org/grpc"
-	lbgrpc "google.golang.org/grpc/balancer/grpclb/grpc_lb_v1"
-	lbpb "google.golang.org/grpc/balancer/grpclb/grpc_lb_v1"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/internal/pretty"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc"
+	lbgrpc "github.com/brotifypacha/grpc/balancer/grpclb/grpc_lb_v1"
+	lbpb "github.com/brotifypacha/grpc/balancer/grpclb/grpc_lb_v1"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/internal/pretty"
+	"github.com/brotifypacha/grpc/status"
 )
 
 var logger = grpclog.Component("fake_grpclb")

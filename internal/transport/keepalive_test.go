@@ -35,12 +35,12 @@ import (
 	"time"
 
 	"golang.org/x/net/http2"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/internal/channelz"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/syscall"
-	"google.golang.org/grpc/keepalive"
-	"google.golang.org/grpc/testdata"
+	"github.com/brotifypacha/grpc/credentials"
+	"github.com/brotifypacha/grpc/internal/channelz"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/internal/syscall"
+	"github.com/brotifypacha/grpc/keepalive"
+	"github.com/brotifypacha/grpc/testdata"
 )
 
 const defaultTestTimeout = 10 * time.Second

@@ -30,9 +30,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"google.golang.org/grpc/credentials"
-	credinternal "google.golang.org/grpc/internal/credentials"
-	xdsinternal "google.golang.org/grpc/internal/credentials/xds"
+	"github.com/brotifypacha/grpc/credentials"
+	credinternal "github.com/brotifypacha/grpc/internal/credentials"
+	xdsinternal "github.com/brotifypacha/grpc/internal/credentials/xds"
 )
 
 // ClientOptions contains parameters to configure a new client-side xDS

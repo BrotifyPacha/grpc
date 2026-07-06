@@ -28,8 +28,8 @@ import (
 	"time"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/internal/transport"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc/internal/transport"
+	"github.com/brotifypacha/grpc/status"
 )
 
 type emptyServiceServer any

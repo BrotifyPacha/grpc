@@ -22,10 +22,10 @@ import (
 	"context"
 	"testing"
 
-	"google.golang.org/grpc/credentials"
-	icredentials "google.golang.org/grpc/internal/credentials"
-	"google.golang.org/grpc/internal/xds"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/credentials"
+	icredentials "github.com/brotifypacha/grpc/internal/credentials"
+	"github.com/brotifypacha/grpc/internal/xds"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 func (s) TestIsDirectPathCluster(t *testing.T) {

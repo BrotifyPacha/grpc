@@ -21,8 +21,8 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/xds/internal"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource"
+	"github.com/brotifypacha/grpc/xds/internal"
+	"github.com/brotifypacha/grpc/xds/internal/xdsclient/xdsresource"
 )
 
 func Test_nameGenerator_generate(t *testing.T) {

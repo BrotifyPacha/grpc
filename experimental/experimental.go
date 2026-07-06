@@ -26,9 +26,9 @@
 package experimental
 
 import (
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/mem"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/mem"
 )
 
 // WithBufferPool returns a grpc.DialOption that configures the use of bufferPool

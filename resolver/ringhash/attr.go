@@ -21,7 +21,7 @@
 package ringhash
 
 import (
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 type hashKeyType string

@@ -30,19 +30,19 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 	"github.com/google/go-cmp/cmp/cmpopts"
-	"google.golang.org/grpc/balancer"
-	grpclbstate "google.golang.org/grpc/balancer/grpclb/state"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/internal/envconfig"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/resolver/dns"
-	dnsinternal "google.golang.org/grpc/internal/resolver/dns/internal"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/resolver"
-	dnspublic "google.golang.org/grpc/resolver/dns"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/balancer"
+	grpclbstate "github.com/brotifypacha/grpc/balancer/grpclb/state"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/internal/envconfig"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/internal/resolver/dns"
+	dnsinternal "github.com/brotifypacha/grpc/internal/resolver/dns/internal"
+	"github.com/brotifypacha/grpc/internal/testutils"
+	"github.com/brotifypacha/grpc/resolver"
+	dnspublic "github.com/brotifypacha/grpc/resolver/dns"
+	"github.com/brotifypacha/grpc/serviceconfig"
 
-	_ "google.golang.org/grpc" // To initialize internal.ParseServiceConfig
+	_ "github.com/brotifypacha/grpc" // To initialize internal.ParseServiceConfig
 )
 
 const (

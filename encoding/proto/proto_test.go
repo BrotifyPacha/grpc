@@ -23,10 +23,10 @@ import (
 	"sync"
 	"testing"
 
-	"google.golang.org/grpc/encoding"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/mem"
-	pb "google.golang.org/grpc/test/codec_perf"
+	"github.com/brotifypacha/grpc/encoding"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/mem"
+	pb "github.com/brotifypacha/grpc/test/codec_perf"
 )
 
 func marshalAndUnmarshal(t *testing.T, codec encoding.CodecV2, expectedBody []byte) {

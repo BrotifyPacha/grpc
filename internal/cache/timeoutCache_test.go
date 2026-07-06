@@ -23,7 +23,7 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/internal/grpctest"
 )
 
 const (

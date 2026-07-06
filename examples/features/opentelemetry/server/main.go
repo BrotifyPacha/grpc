@@ -27,9 +27,9 @@ import (
 	"net"
 	"net/http"
 
-	"google.golang.org/grpc"
-	pb "google.golang.org/grpc/examples/features/proto/echo"
-	"google.golang.org/grpc/stats/opentelemetry"
+	"github.com/brotifypacha/grpc"
+	pb "github.com/brotifypacha/grpc/examples/features/proto/echo"
+	"github.com/brotifypacha/grpc/stats/opentelemetry"
 
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 	"go.opentelemetry.io/otel/exporters/prometheus"

@@ -23,7 +23,7 @@ import (
 	"testing"
 	"unsafe"
 
-	"google.golang.org/grpc/mem"
+	"github.com/brotifypacha/grpc/mem"
 )
 
 func (s) TestBufferPool(t *testing.T) {

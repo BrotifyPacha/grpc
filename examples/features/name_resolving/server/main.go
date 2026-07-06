@@ -26,9 +26,9 @@ import (
 	"log"
 	"net"
 
-	"google.golang.org/grpc"
+	"github.com/brotifypacha/grpc"
 
-	pb "google.golang.org/grpc/examples/features/proto/echo"
+	pb "github.com/brotifypacha/grpc/examples/features/proto/echo"
 )
 
 const addr = "localhost:50051"

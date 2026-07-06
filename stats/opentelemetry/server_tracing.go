@@ -21,8 +21,8 @@ import (
 	"strings"
 
 	"go.opentelemetry.io/otel/trace"
-	"google.golang.org/grpc"
-	otelinternaltracing "google.golang.org/grpc/stats/opentelemetry/internal/tracing"
+	"github.com/brotifypacha/grpc"
+	otelinternaltracing "github.com/brotifypacha/grpc/stats/opentelemetry/internal/tracing"
 )
 
 // traceTagRPC populates context with new span data using the TextMapPropagator

@@ -26,8 +26,8 @@ import (
 	"net"
 	"sync"
 
-	"google.golang.org/grpc"
-	pb "google.golang.org/grpc/examples/features/proto/echo"
+	"github.com/brotifypacha/grpc"
+	pb "github.com/brotifypacha/grpc/examples/features/proto/echo"
 )
 
 var (

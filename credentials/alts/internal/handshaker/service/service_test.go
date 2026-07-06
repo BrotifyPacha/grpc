@@ -21,7 +21,7 @@ package service
 import (
 	"testing"
 
-	"google.golang.org/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/internal/grpctest"
 )
 
 type s struct {

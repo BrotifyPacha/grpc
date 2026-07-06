@@ -36,8 +36,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/mem"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/mem"
 )
 
 // failTestsOnLeakedBuffers is a special flag that will cause tests to fail if

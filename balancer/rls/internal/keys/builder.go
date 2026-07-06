@@ -25,8 +25,8 @@ import (
 	"sort"
 	"strings"
 
-	rlspb "google.golang.org/grpc/internal/proto/grpc_lookup_v1"
-	"google.golang.org/grpc/metadata"
+	rlspb "github.com/brotifypacha/grpc/internal/proto/grpc_lookup_v1"
+	"github.com/brotifypacha/grpc/metadata"
 )
 
 // BuilderMap maps from request path to the key builder for that path.

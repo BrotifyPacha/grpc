@@ -1,4 +1,4 @@
-module google.golang.org/grpc
+module github.com/brotifypacha/grpc
 
 go 1.23
 

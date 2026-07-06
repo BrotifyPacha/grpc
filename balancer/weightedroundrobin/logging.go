@@ -21,8 +21,8 @@ package weightedroundrobin
 import (
 	"fmt"
 
-	"google.golang.org/grpc/grpclog"
-	internalgrpclog "google.golang.org/grpc/internal/grpclog"
+	"github.com/brotifypacha/grpc/grpclog"
+	internalgrpclog "github.com/brotifypacha/grpc/internal/grpclog"
 )
 
 const prefix = "[%p] "

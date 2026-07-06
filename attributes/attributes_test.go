@@ -22,7 +22,7 @@ import (
 	"fmt"
 	"testing"
 
-	"google.golang.org/grpc/attributes"
+	"github.com/brotifypacha/grpc/attributes"
 )
 
 type stringVal struct {

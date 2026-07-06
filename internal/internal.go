@@ -24,8 +24,8 @@ import (
 	"context"
 	"time"
 
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/serviceconfig"
 )
 
 var (

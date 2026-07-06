@@ -23,8 +23,8 @@ package dns
 import (
 	"time"
 
-	"google.golang.org/grpc/internal/resolver/dns"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/internal/resolver/dns"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 // SetResolvingTimeout sets the maximum duration for DNS resolution requests.

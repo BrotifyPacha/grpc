@@ -28,10 +28,10 @@ import (
 	"net"
 	"time"
 
-	"google.golang.org/grpc"
+	"github.com/brotifypacha/grpc"
 
-	pb "google.golang.org/grpc/examples/features/proto/echo"
-	"google.golang.org/grpc/internal/grpcsync"
+	pb "github.com/brotifypacha/grpc/examples/features/proto/echo"
+	"github.com/brotifypacha/grpc/internal/grpcsync"
 )
 
 var port = flag.Int("port", 50052, "port number")

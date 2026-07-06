@@ -22,9 +22,9 @@ import (
 	"net/url"
 	"testing"
 
-	"google.golang.org/grpc/attributes"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/attributes"
+	"github.com/brotifypacha/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/resolver"
 )
 
 type s struct {

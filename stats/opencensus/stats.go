@@ -26,12 +26,12 @@ import (
 	"go.opencensus.io/stats/view"
 	"go.opencensus.io/tag"
 
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/stats"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/stats"
+	"github.com/brotifypacha/grpc/status"
 )
 
 var logger = grpclog.Component("opencensus-instrumentation")

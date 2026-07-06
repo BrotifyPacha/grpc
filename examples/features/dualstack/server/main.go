@@ -26,8 +26,8 @@ import (
 	"net"
 	"sync"
 
-	"google.golang.org/grpc"
-	hwpb "google.golang.org/grpc/examples/helloworld/helloworld"
+	"github.com/brotifypacha/grpc"
+	hwpb "github.com/brotifypacha/grpc/examples/helloworld/helloworld"
 )
 
 type greeterServer struct {

@@ -29,12 +29,12 @@ import (
 	"fmt"
 	"sync"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/resolver"
+	"github.com/brotifypacha/grpc/balancer"
+	"github.com/brotifypacha/grpc/connectivity"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/resolver"
 
-	internalgrpclog "google.golang.org/grpc/internal/grpclog"
+	internalgrpclog "github.com/brotifypacha/grpc/internal/grpclog"
 )
 
 var (

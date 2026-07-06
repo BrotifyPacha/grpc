@@ -31,13 +31,13 @@ import (
 	"github.com/google/uuid"
 	"go.opencensus.io/trace"
 
-	"google.golang.org/grpc"
-	binlogpb "google.golang.org/grpc/binarylog/grpc_binarylog_v1"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/internal"
-	iblog "google.golang.org/grpc/internal/binarylog"
-	"google.golang.org/grpc/internal/grpcutil"
-	"google.golang.org/grpc/stats/opencensus"
+	"github.com/brotifypacha/grpc"
+	binlogpb "github.com/brotifypacha/grpc/binarylog/grpc_binarylog_v1"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/internal"
+	iblog "github.com/brotifypacha/grpc/internal/binarylog"
+	"github.com/brotifypacha/grpc/internal/grpcutil"
+	"github.com/brotifypacha/grpc/stats/opencensus"
 )
 
 var lExporter loggingExporter

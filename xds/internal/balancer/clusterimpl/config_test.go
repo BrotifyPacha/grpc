@@ -22,11 +22,11 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/balancer"
-	_ "google.golang.org/grpc/balancer/roundrobin"
-	_ "google.golang.org/grpc/balancer/weightedtarget"
-	internalserviceconfig "google.golang.org/grpc/internal/serviceconfig"
-	"google.golang.org/grpc/internal/xds/bootstrap"
+	"github.com/brotifypacha/grpc/balancer"
+	_ "github.com/brotifypacha/grpc/balancer/roundrobin"
+	_ "github.com/brotifypacha/grpc/balancer/weightedtarget"
+	internalserviceconfig "github.com/brotifypacha/grpc/internal/serviceconfig"
+	"github.com/brotifypacha/grpc/internal/xds/bootstrap"
 )
 
 const (

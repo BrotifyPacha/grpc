@@ -22,10 +22,10 @@ import (
 	"context"
 	"sync"
 
-	"google.golang.org/grpc"
-	grpcinternal "google.golang.org/grpc/internal"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/orca/internal"
+	"github.com/brotifypacha/grpc"
+	grpcinternal "github.com/brotifypacha/grpc/internal"
+	"github.com/brotifypacha/grpc/metadata"
+	"github.com/brotifypacha/grpc/orca/internal"
 	"google.golang.org/protobuf/proto"
 )
 

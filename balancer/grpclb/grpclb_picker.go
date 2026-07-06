@@ -23,10 +23,10 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"google.golang.org/grpc/balancer"
-	lbpb "google.golang.org/grpc/balancer/grpclb/grpc_lb_v1"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/status"
+	"github.com/brotifypacha/grpc/balancer"
+	lbpb "github.com/brotifypacha/grpc/balancer/grpclb/grpc_lb_v1"
+	"github.com/brotifypacha/grpc/codes"
+	"github.com/brotifypacha/grpc/status"
 )
 
 // rpcStats is same as lbpb.ClientStats, except that numCallsDropped is a map

@@ -26,7 +26,7 @@ import (
 	"io"
 	"testing"
 
-	"google.golang.org/grpc/mem"
+	"github.com/brotifypacha/grpc/mem"
 )
 
 const (

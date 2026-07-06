@@ -24,8 +24,8 @@ import (
 	"strings"
 	"testing"
 
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/internal"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc/internal"
 )
 
 func (s) TestAddGlobalDialOptions(t *testing.T) {

@@ -27,8 +27,8 @@ import (
 	"time"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/authz/audit"
-	"google.golang.org/grpc/internal/grpctest"
+	"github.com/brotifypacha/grpc/authz/audit"
+	"github.com/brotifypacha/grpc/internal/grpctest"
 )
 
 type s struct {

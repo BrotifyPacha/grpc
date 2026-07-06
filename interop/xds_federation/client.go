@@ -27,17 +27,17 @@ import (
 	"sync"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/google"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/interop"
+	"github.com/brotifypacha/grpc"
+	"github.com/brotifypacha/grpc/credentials/google"
+	"github.com/brotifypacha/grpc/credentials/insecure"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/interop"
 
-	_ "google.golang.org/grpc/balancer/grpclb"      // Register the grpclb load balancing policy.
-	_ "google.golang.org/grpc/balancer/rls"         // Register the RLS load balancing policy.
-	_ "google.golang.org/grpc/xds/googledirectpath" // Register xDS resolver required for c2p directpath.
+	_ "github.com/brotifypacha/grpc/balancer/grpclb"      // Register the grpclb load balancing policy.
+	_ "github.com/brotifypacha/grpc/balancer/rls"         // Register the RLS load balancing policy.
+	_ "github.com/brotifypacha/grpc/xds/googledirectpath" // Register xDS resolver required for c2p directpath.
 
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
+	testgrpc "github.com/brotifypacha/grpc/interop/grpc_testing"
 )
 
 const (

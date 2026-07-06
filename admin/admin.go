@@ -30,9 +30,9 @@
 package admin
 
 import (
-	"google.golang.org/grpc"
-	channelzservice "google.golang.org/grpc/channelz/service"
-	internaladmin "google.golang.org/grpc/internal/admin"
+	"github.com/brotifypacha/grpc"
+	channelzservice "github.com/brotifypacha/grpc/channelz/service"
+	internaladmin "github.com/brotifypacha/grpc/internal/admin"
 )
 
 func init() {

@@ -21,7 +21,7 @@
 package httpfilter
 
 import (
-	iresolver "google.golang.org/grpc/internal/resolver"
+	iresolver "github.com/brotifypacha/grpc/internal/resolver"
 	"google.golang.org/protobuf/proto"
 )
 

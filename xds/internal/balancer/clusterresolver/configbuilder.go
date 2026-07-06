@@ -23,17 +23,17 @@ import (
 	"fmt"
 	"sort"
 
-	"google.golang.org/grpc/internal/balancer/weight"
-	"google.golang.org/grpc/internal/hierarchy"
-	internalserviceconfig "google.golang.org/grpc/internal/serviceconfig"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/resolver/ringhash"
-	"google.golang.org/grpc/xds/internal"
-	"google.golang.org/grpc/xds/internal/balancer/clusterimpl"
-	"google.golang.org/grpc/xds/internal/balancer/outlierdetection"
-	"google.golang.org/grpc/xds/internal/balancer/priority"
-	"google.golang.org/grpc/xds/internal/balancer/wrrlocality"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource"
+	"github.com/brotifypacha/grpc/internal/balancer/weight"
+	"github.com/brotifypacha/grpc/internal/hierarchy"
+	internalserviceconfig "github.com/brotifypacha/grpc/internal/serviceconfig"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/resolver/ringhash"
+	"github.com/brotifypacha/grpc/xds/internal"
+	"github.com/brotifypacha/grpc/xds/internal/balancer/clusterimpl"
+	"github.com/brotifypacha/grpc/xds/internal/balancer/outlierdetection"
+	"github.com/brotifypacha/grpc/xds/internal/balancer/priority"
+	"github.com/brotifypacha/grpc/xds/internal/balancer/wrrlocality"
+	"github.com/brotifypacha/grpc/xds/internal/xdsclient/xdsresource"
 )
 
 const million = 1000000

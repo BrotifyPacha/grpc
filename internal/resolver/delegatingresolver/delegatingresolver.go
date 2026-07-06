@@ -26,12 +26,12 @@ import (
 	"net/url"
 	"sync"
 
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/internal/proxyattributes"
-	"google.golang.org/grpc/internal/transport"
-	"google.golang.org/grpc/internal/transport/networktype"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/brotifypacha/grpc/grpclog"
+	"github.com/brotifypacha/grpc/internal/proxyattributes"
+	"github.com/brotifypacha/grpc/internal/transport"
+	"github.com/brotifypacha/grpc/internal/transport/networktype"
+	"github.com/brotifypacha/grpc/resolver"
+	"github.com/brotifypacha/grpc/serviceconfig"
 )
 
 var (

@@ -26,7 +26,7 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc/internal"
+	"github.com/brotifypacha/grpc/internal"
 )
 
 type testLogger struct {
